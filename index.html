@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>My Image Gallery</h1>
+
+<div class="gallery">
+
+    <img src="D:\CodeAlpha Projects\Image-Gallary\images\city.jpeg" onclick="openLightbox(this)">
+    <img src="D:\CodeAlpha Projects\Image-Gallary\images\animal.jpeg" onclick="openLightbox(this)">
+    <img src="D:\CodeAlpha Projects\Image-Gallary\images\nature1.jpeg" onclick="openLightbox(this)">
+    
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox">
+    <span onclick="closeLightbox()">X</span>
+    <img id="lightbox-img">
+    <button onclick="prevImage()">Prev</button>
+    <button onclick="nextImage()">Next</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
